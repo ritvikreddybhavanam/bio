@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "963262012732",
+    "project_id": "biomass-9a8ca",
+    "storage_bucket": "biomass-9a8ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963262012732:android:eb551aeb06f9ade20dd239",
+        "android_client_info": {
+          "package_name": "com.example.bio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS_k_uXz_GeV8C5DaIWhVAsEWEyJKJEX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
